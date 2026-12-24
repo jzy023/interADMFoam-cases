@@ -1,6 +1,6 @@
 # interADMFoam-case
 
-interADMFoam coupleds Anaerobic Digestion Model No.1 with multiphase OpenFOAM simulations. It is developed from the Coupled Hydrodynamics and Anaerobic Digestion (CHAD) framework for OpenFOAM v2206. This repository contains the running cases, data and the corresponding dataprocessing python scripts for the OpenFOAM solver interADMFoam. 
+interADMFoam coupleds Anaerobic Digestion Model No.1 with multiphase OpenFOAM simulations. It is developed from the Coupled Hydrodynamics and Anaerobic Digestion (CHAD) framework for OpenFOAM v2206. This repository contains the running cases, data and the corresponding dataprocessing python scripts for the OpenFOAM solver interADMFoam. The running cases and data are licensed under [MIT + NO CLAUDE License (`MITNC-1.0`)](https://github.com/the-shop/mitnc#mit--no-claude-license-mitnc-10).
 
 <!-- ## `./solver/` - OpenFOAM solver
 
