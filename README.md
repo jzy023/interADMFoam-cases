@@ -43,10 +43,10 @@ The archive is organized into:
 | `Figure1_benchmark_Rosen.csv` | Fig. 1 | Reference ADM1 solution, MATLAB implementation of Rosén et al. (2006), 0–200 d (Fig. 1 shows 0–10 d) |
 | `Figure1_benchmark_CHAD.csv` | Fig. 1 | Reference solution, CHAD framework (Kumar et al., 2024) |
 | `Figure1_benchmark_ADMFoam.csv` | Fig. 1 | ADMFoam (this work) |
-| `Figure2_profile_Alpha_interADMFoam_t_{0.1,0.3,0.5}.csv`, `Figure2_profile_Alpha_interCondensatingEvaporatingFoam_t_{0.1,0.3,0.5}.csv` | Fig. 2 (d)–(f) | Single-bubble benchmark, interADMFoam vs interCondensatingEvaporatingFoam: liquid volume fraction field (`alpha.liquid`); the curves in Fig. 2 are averages over x at each y |
-| `Figure3_profile_Sch4_interADMFoam_noCST_t_{0.1,0.5,0.9}.csv` (without CST; column `Sch4.Alpha_test`), `Figure3_profile_Sch4_interADMFoam_CST_t_{0.1,0.5,0.9}.csv` (with CST; column `Sch4`) | Fig. 3 (d)–(f) | Chemical transport benchmark: S_ch4 field; the curves in Fig. 3 are averages over x at each y |
-| `Figure4_benchmark_interADMFoam_{inflow,noInflow}.csv` | Fig. 4 | interADMFoam (this work); `inflow` = CSTR, `noInflow` = batch reactor |
-| `Figure4_benchmark_Rosen_{inflow,noInflow}.csv` | Fig. 4 | ADM1 reference solution of Rosén et al. (2006); `inflow` = CSTR, `noInflow` = batch reactor |
+| `Figure2_profile_Alpha_interADMFoam_t_*.csv`, `Figure2_profile_Alpha_interCondensatingEvaporatingFoam_t_*.csv` | Fig. 2 (d)–(f) | Single-bubble benchmark, interADMFoam vs interCondensatingEvaporatingFoam: liquid volume fraction field (`alpha.liquid`); the curves in Fig. 2 are averages over x at each y |
+| `Figure3_profile_Sch4_interADMFoam_noCST_t_*.csv` (without CST; column `Sch4.Alpha_test`), `Figure3_profile_Sch4_interADMFoam_CST_t_*.csv` (with CST; column `Sch4`) | Fig. 3 (d)–(f) | Chemical transport benchmark: S_ch4 field; the curves in Fig. 3 are averages over x at each y |
+| `Figure4_benchmark_interADMFoam_*.csv` | Fig. 4 | interADMFoam (this work); `inflow` = CSTR, `noInflow` = batch reactor |
+| `Figure4_benchmark_Rosen_*.csv` | Fig. 4 | ADM1 reference solution of Rosén et al. (2006); `inflow` = CSTR, `noInflow` = batch reactor |
 | `Figure5_{batch,cstr}_{case}.csv` | Fig. 5, Table 1, Figs. S3–S4 | Case study, 0–600 s, domain-averaged values |
 | `Table1_case_metrics.py` | Table 1 | Python script (pandas) that computes Table 1 from the `Figure5_*.csv` files in this folder: `python3 Table1_case_metrics.py` |
 
